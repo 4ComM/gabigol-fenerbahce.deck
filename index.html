@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Gabriel Barbosa | Fenerbahçe | 4ComM</title><meta property="og:title" content="Gabriel Barbosa | Fenerbahçe"><meta property="og:description" content="38 goal involvements in 2026. Season, data and highlight videos."><meta property="og:type" content="website"><meta property="og:url" content="https://4comm.github.io/gabigol-fenerbahce.deck/"><meta property="og:image" content="https://4comm.github.io/gabigol-fenerbahce.deck/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><style>@font-face {
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1"><meta name="robots" content="noindex"><title>Gabriel Barbosa | Fenerbahçe | 4ComM</title><meta property="og:title" content="Gabriel Barbosa | Fenerbahçe"><meta property="og:description" content="38 goal involvements in 2026. Season, data and highlight videos."><meta property="og:type" content="website"><meta property="og:url" content="https://4comm.github.io/gabigol-fenerbahce.deck/"><meta property="og:image" content="https://4comm.github.io/gabigol-fenerbahce.deck/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><style>@font-face {
   font-family: 'Chakra Petch';
   font-style: normal;
   font-weight: 400;
@@ -265,7 +265,7 @@ const FLAGS=[
  svgf('<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>')];
 const PLAY='<svg viewBox="0 0 24 24" width="100%" height="100%"><circle cx="12" cy="12" r="12" fill="#111"/><path d="M9.5 7.5L17 12l-7.5 4.5z" fill="#E8B84B"/></svg>';
 const banner=cls=>`<a class="ppb ${cls}" href="${D.pp}" target="_blank" rel="noopener"><i>${PLAY}</i><span><em>${t('ppK')}</em><b>${t('cta').replace(' →','')}</b><u>${t('ppSub')}</u></span><strong>${t('ppBtn')}</strong></a>`;
-const mob=()=>innerWidth<820||(innerHeight>innerWidth&&innerWidth<1000);
+const mob=()=>matchMedia('(max-width:819px)').matches||matchMedia('(pointer:coarse) and (max-device-width:1000px)').matches||(innerHeight>innerWidth&&innerWidth<1000);
 const nf=(v,d=0)=>v.toLocaleString(['en-GB','tr-TR','pt-BR','es-ES'][L],{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:true});
 const pct=v=>L===1?'%'+nf(v,1):nf(v,1)+'%';
 
@@ -370,5 +370,5 @@ addEventListener('resize',fit);
 let tx=null,ty=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
 addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(dy))vai(TELA+(dx<0?1:-1));tx=null;},{passive:true});
 const q=new URLSearchParams(location.search);if(q.get('lang'))L=Math.max(0,LG.indexOf(q.get('lang')));
-TELA=Math.max(0,Math.min(4,(+location.hash.slice(1)||1)-1));desenha();fit();
+TELA=Math.max(0,Math.min(4,(+location.hash.slice(1)||1)-1));fit();desenha();
 </script></body></html>
